@@ -16,6 +16,7 @@ const total = lessons.length;
 const numberFromHash = () => /^#step-([1-9])$/.exec(location.hash)?.[1];
 const overviewActive = () => location.hash === "#overview";
 const reviewActive = () => location.hash === "#review";
+const blockEntitiesActive = () => location.hash === "#block-entities";
 const current = () => Number(numberFromHash() || 0) - 1;
 const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({
   "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
@@ -158,17 +159,20 @@ function renderLesson(i) {
 function show(focus) {
   if (reviewActive()) renderReview();
   else if (overviewActive()) renderOverview();
+  else if (blockEntitiesActive()) renderBlockEntityLesson(byId("lesson"), progress.step + 1);
   else {
     const i = Math.max(0, current());
     progress.step = i; save(); renderLesson(i);
   }
   renderNav();
+  if (blockEntitiesActive()) byId("ber-link").setAttribute("aria-current", "page");
+  else byId("ber-link").removeAttribute("aria-current");
   if (focus) {
     document.querySelector(".lesson-title").focus({preventScroll:true});
     byId("lesson").scrollIntoView({block:"start"});
   }
 }
-if (!reviewActive() && !overviewActive() && current() < 0) {
+if (!reviewActive() && !overviewActive() && !blockEntitiesActive() && current() < 0) {
   const i = Number.isInteger(progress.step) && progress.step >= 0 && progress.step < total ? progress.step : 0;
   history.replaceState(null, "", "#step-" + (i+1));
 }
