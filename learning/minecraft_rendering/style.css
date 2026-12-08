@@ -1,11 +1,11 @@
 :root {
 	color-scheme : dark;
-	--bg : #0b1424;
+	--bg : #224c89;
 	--card : #101e31;
 	--raised : #15263b;
 	--line : #263a52;
 	--muted : #a6b9ce;
-	--accent : #79ecd0;
+	--accent : #ffffff;
 	--white : #eef5fd;
 	--mono : "IBM Plex Mono", Consolas,monospace;
 }
@@ -89,8 +89,8 @@ header {
 	place-items : center;
 	width : 32px;
 	height : 32px;
-	background : #163b43;
-	border : 1px solid #317576;
+	background : #162843;
+	border : 1px solid #314f76;
 	border-radius : 8px;
 	color : var(--accent);
 	font-size : 26px;
@@ -244,9 +244,9 @@ aside {
 }
 
 .navstep[aria-current=step] {
-	background : #193843;
-	border-color : #2d6065;
-	color : #e4fff9;
+	background : #192d43;
+	border-color : #2d4965;
+	color : #e4f6ff;
 }
 
 .navstep:hover {
@@ -297,7 +297,7 @@ main {
 .tag {
 	color : var(--accent);
 	font-size : 12px;
-	background : #15333c;
+	background : #15293c;
 	padding : 4px 8px;
 	border-radius : 5px;
 }
@@ -327,7 +327,7 @@ main {
 }
 
 .chain code {
-	color : #b6f8eb;
+	color : #b6d5f8;
 	background : #16313e;
 	border-radius : 4px;
 	padding : 3px 6px;
@@ -369,7 +369,7 @@ pre {
 	background : #0a1423;
 	border-radius : 7px;
 	padding : 13px;
-	color : #c2f8ec;
+	color : #c2e3f8;
 	overflow : auto;
 	font-size : 12px;
 }
@@ -439,7 +439,7 @@ input {
 
 .primary {
 	background : var(--accent);
-	color : #082820;
+	color : #081328;
 	border-color : var(--accent);
 	font-weight : 750;
 }
@@ -593,7 +593,7 @@ footer {
 }
 
 .method-name {
-	color : #b6f8eb;
+	color : #b6daf8;
 	font-size : 13px;
 }
 
