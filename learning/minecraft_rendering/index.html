@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="沿一次放置追踪 Minecraft Java 原版地形网格的重建、上传与绘制。">
+    <meta name="description" content="放置方块->渲染到屏幕的机制">
     <title>方块渲染追踪 · Minecraft Java</title>
     <link rel="stylesheet" href="style.css?v=ber1">
     <script defer src="lessons.js"></script>
@@ -24,7 +24,7 @@
 <div class="wrap">
     <section class="hero">
         <div>
-            <h1>从方块放置<br>到<span>屏幕像素</span></h1>
+            <h1>渲区块方块染机制</h1>
             <p class="intro">利用上下游关系，连通从放方块到渲染的所有机制</p>
             <!--原文：跟踪一块石头的状态更新。沿着同一条原版地形渲染路径，逐步查看谁调用谁、数据如何交接，以及跨版本时该到哪里找源码。-->
             <div class="versions"><strong>1.16.5 — 1.19.4</strong></div>
